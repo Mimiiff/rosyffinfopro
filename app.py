@@ -59,7 +59,7 @@ JWT_CACHE_SECONDS = int(os.getenv("JWT_CACHE_SECONDS", "600"))
 
 ACCOUNTS_FILE = os.getenv("ACCOUNTS_FILE", "accounts.json")
 
-RAW_API_KEYS = os.getenv("API_KEYS", "chikuupie,default-secret-key")
+RAW_API_KEYS = os.getenv("API_KEYS", ",")
 VALID_API_KEYS = {k.strip() for k in RAW_API_KEYS.split(",") if k.strip()}
 REQUIRE_API_KEY = os.getenv("REQUIRE_API_KEY", "true").lower() == "true"
 
